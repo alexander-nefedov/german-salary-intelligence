@@ -1,0 +1,6 @@
+report_year,region_code,index_base_year,real_wage_index,nominal_wage_index,real_wage_yoy_pct,nominal_wage_yoy_pct,source_table,source_url
+2021,DE,2025,99.2,83.9,,3.1,62361-0020,https://genesis.destatis.de/datenbank/online/statistic/62361/table/62361-0020
+2022,DE,2025,95.1,86.0,-4.1,2.5,62361-0020,https://genesis.destatis.de/datenbank/online/statistic/62361/table/62361-0020
+2023,DE,2025,95.3,91.2,0.2,6.0,62361-0020,https://genesis.destatis.de/datenbank/online/statistic/62361/table/62361-0020
+2024,DE,2025,98.1,96.0,2.9,5.3,62361-0020,https://genesis.destatis.de/datenbank/online/statistic/62361/table/62361-0020
+2025,DE,2025,100.0,100.0,1.9,4.2,62361-0020,https://genesis.destatis.de/datenbank/online/statistic/62361/table/62361-0020

@@ -1,0 +1,6 @@
+report_year,region_code,cpi_annual_average,cpi_base_year,source_table,source_url
+2021,DE,103.1,2020,61111-0001,https://genesis.destatis.de/datenbank/online/statistic/61111/table/61111-0001
+2022,DE,110.2,2020,61111-0001,https://genesis.destatis.de/datenbank/online/statistic/61111/table/61111-0001
+2023,DE,116.7,2020,61111-0001,https://genesis.destatis.de/datenbank/online/statistic/61111/table/61111-0001
+2024,DE,119.3,2020,61111-0001,https://genesis.destatis.de/datenbank/online/statistic/61111/table/61111-0001
+2025,DE,121.9,2020,61111-0001,https://genesis.destatis.de/datenbank/online/statistic/61111/table/61111-0001

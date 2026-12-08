@@ -1,0 +1,6 @@
+report_year,region_code,occupation_code,median_gross_monthly_eur,vacancies_inflow_12m,earnings_source_url,vacancy_inflow_source_url
+2021,DE,43,5302,52109,https://dserver.bundestag.de/btd/20/127/2012721.pdf#page=273,https://chatgpt.com/library?file_id=libfile_9e13f81804bc8191a59518e39038bb94&account_id=personal
+2022,DE,43,5476,61584,https://dserver.bundestag.de/btd/20/127/2012721.pdf#page=273,https://chatgpt.com/library?file_id=libfile_9e13f81804bc8191a59518e39038bb94&account_id=personal
+2023,DE,43,5688,56749,https://dserver.bundestag.de/btd/20/127/2012721.pdf#page=273,https://chatgpt.com/library?file_id=libfile_9e13f81804bc8191a59518e39038bb94&account_id=personal
+2024,DE,43,5907,43880,https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Fachstatistiken/Beschaeftigung/Generische-Publikationen/Blickpunkt-Arbeitsmarkt-Analyse-zur-Entgeltstatistik.pdf?__blob=publicationFile&v=6#page=12,https://chatgpt.com/library?file_id=libfile_9e13f81804bc8191a59518e39038bb94&account_id=personal
+2025,DE,43,6114,39061,https://statistik.arbeitsagentur.de/DE/Statischer-Content/Statistiken/Fachstatistiken/Beschaeftigung/Generische-Publikationen/Blickpunkt-Arbeitsmarkt-Analyse-zur-Entgeltstatistik.pdf#page=12,https://chatgpt.com/library?file_id=libfile_9e13f81804bc8191a59518e39038bb94&account_id=personal
